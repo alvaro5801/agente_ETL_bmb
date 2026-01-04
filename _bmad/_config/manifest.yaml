@@ -1,0 +1,9 @@
+installation:
+  version: 6.0.0-alpha.22
+  installDate: 2026-01-04T14:53:54.886Z
+  lastUpdated: 2026-01-04T14:53:54.886Z
+modules:
+  - core
+  - bmb
+ides:
+  - cursor
